@@ -1,0 +1,19 @@
+# Android/IDE
+*.iml
+.idea/
+captures/
+
+# Gradle/build outputs
+.gradle/
+build/
+app/build/
+
+# Local machine config
+local.properties
+
+# Native build intermediates
+.externalNativeBuild/
+.cxx/
+
+# Misc
+.DS_Store
